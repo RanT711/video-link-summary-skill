@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Link Summary"
+  short_description: "Download videos and summarize their visual and audio content"
+  default_prompt: "Analyze this video link and produce a Chinese summary covering both the visuals and audio."
