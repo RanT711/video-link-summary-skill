@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Local secrets and authentication material
+.env
+.env.*
+*cookie*.txt
+cookies.sqlite
+*.har
+
+# Downloaded and generated media
+artifacts/
+downloads/
+models/
+*.part
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.avi
+*.mp3
+*.m4a
+*.wav
+*.flac
+
+# Local editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
