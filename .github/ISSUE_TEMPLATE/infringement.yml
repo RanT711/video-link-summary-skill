@@ -1,0 +1,38 @@
+name: 侵权下架 / Takedown
+description: 报告仓库中涉嫌侵犯合法权益的代码、说明或链接
+title: "[Takedown] "
+labels:
+  - takedown
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请勿在公开 Issue 中提交身份证件、账号密码、Cookie、住址等敏感信息。维护者会核实有效通知，并在核实后 24 小时内删除或下架相关内容/链接。
+  - type: textarea
+    id: material
+    attributes:
+      label: 涉及的仓库内容
+      description: 请提供具体文件、行号、页面或链接。
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: 权利说明
+      description: 请简要说明你拥有的权利，以及为何认为该内容构成侵权。
+    validations:
+      required: true
+  - type: textarea
+    id: action
+    attributes:
+      label: 希望采取的措施
+      description: 请说明希望删除、修改或停止链接的具体内容。
+    validations:
+      required: true
+  - type: checkboxes
+    id: declaration
+    attributes:
+      label: 善意声明
+      options:
+        - label: 我确认以上信息真实，并基于善意提交此通知。
+          required: true
